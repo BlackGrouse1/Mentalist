@@ -1,3 +1,5 @@
 venv
 .vscode
 __pycache__
+/GUIDE_RU.md
+/private/

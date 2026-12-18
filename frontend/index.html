@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mentalist · Поиск профилей</title>
+<link rel="icon" href="/logo.png"><link rel="stylesheet" href="/ui/style.css">
+<header><nav><img src="/logo.png" alt="">Mentalist <button id="sites">Площадки ↗</button></nav></header>
+<main>
+<form id="search">
+<div class="tabs"><button type="button" id="username" class="active">По нику</button><button type="button" id="name">По имени</button></div>
+<div class="row"><input id="query" required maxlength="120" aria-label="Запрос" placeholder="Введите ник, например @northbyte"><select id="source" aria-label="Источник"><option value="web">Sherlock + базы</option><option value="all">Все базы</option><option value="profiles">Профили</option><option value="athletes">Спортсмены</option><option value="olympiads">Олимпиады</option></select><button class="primary" id="run">Найти →</button></div>
+<small id="hint"></small></form>
+<div id="status" role="status"></div>
+<section id="report" hidden>
+<div class="bar"><h1>Граф связей</h1><span id="badge"></span><div id="pages"></div></div>
+<div class="canvas"><div id="root"></div><div id="cards"></div><div id="verdict"></div>
+<div class="legend"><i></i>Совпадение <i></i>Гипотеза</div></div>
+<article><h2>Основания связи</h2><div id="facts"></div></article>
+<details id="selection"><summary>Записи и описания</summary>
+<div class="controls"><input id="find" placeholder="Площадка, имя или текст" aria-label="Фильтр записей"><button id="all">Все</button><button id="bios">С описанием</button><button id="shown">Только видимые</button><button id="none">Снять выбор</button></div>
+<small id="count"></small><div id="list"></div></details>
+<details><summary>Источники и ошибки</summary><div id="sources"></div></details>
+<article id="dossier">
+<div class="bar"><h2>Досье по источникам</h2><button id="edit">Выбрать записи</button></div>
+<div id="summary" aria-live="polite"></div>
+</article>
+<details id="ai"><summary>Локальный анализ · Ollama</summary>
+<button id="models">Обновить модели</button><small id="modelStatus"></small>
+<form id="ask"><select id="model" required aria-label="Модель"><option value="">Выберите модель</option></select><input id="question" maxlength="500" placeholder="Вопрос к записям" aria-label="Вопрос"><button class="primary">Спросить</button></form>
+<p id="answer"></p></details>
+<div id="exports"><button id="download">Сохранить отчёт ↓</button></div></section>
+<button id="example">Открыть учебный пример ↗</button>
+<dialog><form method="dialog"><button>Закрыть ×</button></form><h2>Площадки Sherlock</h2><input id="filter" placeholder="Фильтр по названию"><div id="directory"></div></dialog>
+</main><script src="/ui/export.js"></script><script src="/ui/app.js"></script></html>

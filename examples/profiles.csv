@@ -1,0 +1,6 @@
+name,username,url,description,avatar,html,site
+Алексей Примеров,example_one,https://example.org/a,,icon.svg,profile.html,GitHub
+Алексей Примеров,example_two,https://example.org/b,Учебный профиль,icon.svg,,GitLab
+Мира Север,northbyte,https://example.org/c,Открытые проекты и заметки,icon.svg,,GitHub
+Мира Север,northbyte,https://example.org/d,Канал о разработке,icon.svg,,Telegram
+Мира Север,northbyte,https://example.org/e,Дизайн интерфейсов,,,Instagram
